@@ -12,7 +12,7 @@
 ## 🚀 Apps I've Built
 - 💸 **[Pocketbird](https://apps.apple.com/th/app/pocketbird-expense-tracker/id6793424512)**: personal finance tracker for iOS, Apple Watch and [web](https://app.pocketbirdapp.com)
 - 🔖 **[Snikko](https://apps.apple.com/us/app/snikko/id6774464207)**: QR & barcode wallet
-- 🖥 **Reach**: native remote desktop app for iOS
+- 🖥 **[Reach](https://reachremote.dev/)**: native remote desktop app for iOS
 
 ## 📫 Let's Connect
 🌍 [nat-touring.dev](https://nat-touring.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/nattapong-pallawal-9b997a11b)
